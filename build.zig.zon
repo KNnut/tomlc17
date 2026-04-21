@@ -1,0 +1,18 @@
+.{
+    .name = .tomlc17,
+    .version = "0.0.0+260414",
+    .fingerprint = 0x58caba4a72c2e110,
+    .minimum_zig_version = "0.15.2",
+    .dependencies = .{
+        .tomlc17 = .{
+            .url = "git+https://github.com/cktan/tomlc17?ref=R260414#6543a201139b164a6946c546c56a1b66f6c3d18e",
+            .hash = "N-V-__8AADurAgDbPo-nNjphWXUaNegODAnuKpQZBcR3TSie",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "LICENSE",
+        "README.md",
+    },
+}
